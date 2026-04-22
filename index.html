@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Libro Pro | Library Manager</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;600;800&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="dashboard">
+        <aside class="sidebar">
+            <div class="brand">Libro<span>.</span></div>
+            <nav class="nav-menu">
+                <button class="nav-link active" data-tab="all">📚 All Collection</button>
+                <button class="nav-link" data-tab="borrowed">🔄 Borrowed</button>
+                <button class="nav-link" data-tab="favorites">❤️ Favorites</button>
+            </nav>
+            <div class="stats">
+                <div class="stat-item">
+                    <span id="totalBooks">0</span>
+                    <label>Total Books</label>
+                </div>
+            </div>
+        </aside>
+
+        <main class="main-content">
+            <header class="header">
+                <div class="search-bar">
+                    <input type="text" id="searchInput" placeholder="Search by title or author...">
+                </div>
+                <div class="header-actions">
+                    <select id="categoryFilter">
+                        <option value="All">All Categories</option>
+                        <option value="Fiction">Fiction</option>
+                        <option value="Tech">Tech</option>
+                        <option value="Design">Design</option>
+                        <option value="History">History</option>
+                    </select>
+                    <button class="add-btn" id="openModal">+ Add Book</button>
+                </div>
+            </header>
+
+            <div class="content-grid" id="bookGrid">
+                </div>
+        </main>
+    </div>
+
+    <div class="modal-overlay" id="modalOverlay">
+        <div class="modal">
+            <h2>Add New Book</h2>
+            <form id="bookForm">
+                <input type="text" id="title" placeholder="Book Title" required>
+                <input type="text" id="author" placeholder="Author Name" required>
+                <select id="category">
+                    <option value="Fiction">Fiction</option>
+                    <option value="Tech">Tech</option>
+                    <option value="Design">Design</option>
+                    <option value="History">History</option>
+                </select>
+                <div class="modal-btns">
+                    <button type="button" id="closeModal">Cancel</button>
+                    <button type="submit" class="submit-btn">Save Book</button>
+                </div>
+            </form>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
